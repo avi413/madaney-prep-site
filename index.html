@@ -8,21 +8,26 @@
 <meta name="apple-mobile-web-app-title" content="הכנה למדעני העתיד">
 <title>קורס הכנה למבחן מדעני העתיד</title>
 <meta name="claude:search" content="אתר תרגול בעברית להכנה למבחן מיון בן שישה פרקים: חשיבה מילולית, חשיבה כמותית וצורות. כולל שיעורי אסטרטגיה, שאלות תרגול עם הסברים, סימולציית פרק של 20 דקות, חזרה על טעויות ותכנית לימוד של 14 יום. עיצוב נקי המותאם לטלפון, כמו אפליקציית תרגול לפסיכומטרי.">
+<meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div id="gate" class="gate"><form id="gate-form" class="card" autocomplete="off">
+  <h1>🔒 הכנה למדעני העתיד</h1>
+  <p class="muted">האתר פרטי. הקלידו את הסיסמה כדי להיכנס.</p>
+  <input id="gate-pw" type="password" inputmode="text" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="סיסמה" aria-label="סיסמה" required>
+  <label class="check"><input id="gate-keep" type="checkbox" checked><span>זכור אותי במכשיר זה</span></label>
+  <div id="gate-err" class="gate-err" role="alert"></div>
+  <button class="btn block" type="submit">כניסה</button>
+</form></div>
 <main id="app"></main>
-<nav class="tabs" id="tabs">
+<nav class="tabs" id="tabs" hidden>
   <a href="#home" data-t="home"><b>🏠</b>בית</a>
   <a href="#learn" data-t="learn"><b>📘</b>למידה</a>
   <a href="#practice" data-t="practice"><b>✏️</b>תרגול</a>
   <a href="#sim" data-t="sim"><b>⏱️</b>סימולציה</a>
   <a href="#plan" data-t="plan"><b>🗓️</b>תכנית</a>
 </nav>
-<script src="js/data-verbal.js"></script>
-<script src="js/data-quant.js"></script>
-<script src="js/shapes.js"></script>
-<script src="js/content.js"></script>
-<script src="js/app.js"></script>
+<script src="js/gate.js"></script>
 </body>
 </html>
